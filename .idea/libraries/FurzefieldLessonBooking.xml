@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="FurzefieldLessonBooking">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/FurzefieldLessonBooking.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
